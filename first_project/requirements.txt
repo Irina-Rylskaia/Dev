@@ -1,0 +1,4 @@
+pip freeze > requirements.txt
+deactivate
+rm -r venv
+pip install -r requirements.txt
